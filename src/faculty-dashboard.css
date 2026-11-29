@@ -1,0 +1,456 @@
+/* Faculty Review Dashboard */
+
+.faculty-dashboard {
+  min-height: 100vh;
+  padding: 36px;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.dashboard-header {
+  max-width: 1400px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.dashboard-eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #4f46e5;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.dashboard-subtitle {
+  margin: 10px 0 0;
+  color: #697386;
+  font-size: 15px;
+}
+
+.review-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border: 1px solid #dfe4ee;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+
+.student-card,
+.metric-card,
+.events-panel,
+.decision-panel {
+  background: #fff;
+  border: 1px solid #e4e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(24, 34, 56, 0.05);
+}
+
+.student-card {
+  max-width: 1400px;
+  margin: 0 auto 20px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.student-avatar {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eef0ff;
+  color: #4f46e5;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.label,
+.metric-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #7a8497;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.student-info h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.student-info p,
+.exam-info span {
+  margin: 5px 0 0;
+  color: #788297;
+  font-size: 13px;
+}
+
+.exam-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.exam-info strong {
+  font-size: 15px;
+}
+
+.metrics-grid {
+  max-width: 1400px;
+  margin: 0 auto 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.metric-card {
+  min-height: 116px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.metric-card strong {
+  font-size: 30px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.metric-card > span:last-child {
+  color: #7b8495;
+  font-size: 12px;
+}
+
+.risk-low strong {
+  color: #10b981;
+}
+
+.risk-medium strong {
+  color: #f59e0b;
+}
+
+.risk-high strong,
+.risk-critical strong {
+  color: #ef4444;
+}
+
+.review-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+}
+
+.events-panel,
+.decision-panel {
+  padding: 22px;
+}
+
+.panel-header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf0f5;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.panel-header h2,
+.decision-panel h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.panel-header p,
+.decision-panel > p {
+  margin: 6px 0 0;
+  color: #7a8497;
+  font-size: 13px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.filter-buttons button {
+  border: 1px solid #e1e5ec;
+  background: #fff;
+  color: #697386;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.filter-buttons button.active {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-row {
+  padding: 18px 0;
+  border-bottom: 1px solid #edf0f5;
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) 90px;
+  align-items: center;
+  gap: 16px;
+}
+
+.event-row:last-child {
+  border-bottom: 0;
+}
+
+.event-severity {
+  width: fit-content;
+  padding: 6px 8px;
+  border-radius: 7px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+.event-severity.critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.event-severity.high {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.event-severity.medium {
+  background: #fef3c7;
+  color: #a16207;
+}
+
+.event-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.event-title h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.event-title time {
+  color: #8992a3;
+  font-size: 11px;
+}
+
+.event-main p {
+  margin: 6px 0 9px;
+  color: #687387;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.event-meta span {
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: #f4f6f9;
+  color: #667085;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.evidence-placeholder {
+  min-height: 64px;
+  border: 1px dashed #cfd5e1;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: #687387;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.evidence-placeholder small {
+  color: #9aa2b1;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.empty-events {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #788297;
+  text-align: center;
+}
+
+.empty-events strong {
+  color: #263147;
+}
+
+.decision-panel {
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.decision-box {
+  margin: 22px 0 14px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f5f7fb;
+}
+
+.decision-box span {
+  display: block;
+  margin-bottom: 5px;
+  color: #7b8495;
+  font-size: 11px;
+}
+
+.decision-box strong {
+  font-size: 16px;
+}
+
+.primary-action,
+.secondary-action {
+  width: 100%;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-action {
+  border: 0;
+  background: #4f46e5;
+  color: #fff;
+}
+
+.secondary-action {
+  margin-top: 9px;
+  border: 1px solid #e0e4ec;
+  background: #fff;
+  color: #5f697b;
+}
+
+.review-note {
+  margin-top: 20px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #fff7ed;
+  color: #8a5a16;
+}
+
+.review-note strong,
+.review-note span {
+  display: block;
+}
+
+.review-note strong {
+  margin-bottom: 4px;
+  font-size: 11px;
+}
+
+.review-note span {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .decision-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 700px) {
+  .faculty-dashboard {
+    padding: 18px;
+  }
+
+  .dashboard-header,
+  .student-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .exam-info {
+    text-align: left;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-header {
+    flex-direction: column;
+  }
+
+  .filter-buttons {
+    justify-content: flex-start;
+  }
+
+  .event-row {
+    grid-template-columns: 1fr;
+  }
+
+  .evidence-placeholder {
+    width: 100%;
+  }
+}
